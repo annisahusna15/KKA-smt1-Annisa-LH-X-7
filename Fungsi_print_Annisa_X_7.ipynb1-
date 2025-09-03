@@ -1,0 +1,689 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyONDWIPC7Rdzm140UnoUd3C",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/annisahusna15/KKA-smt1-Annisa-LH-X-7/blob/main/Fungsi_print_Annisa_X_7.ipynb1-\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "nama: annisa latifatul husna\n",
+        "\n",
+        "kelas:x.7\n",
+        "\n",
+        "absen:03"
+      ],
+      "metadata": {
+        "id": "nReHA3NbVWTt"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# Menampilkan Teks Bebas Dengan tanda Kutip"
+      ],
+      "metadata": {
+        "id": "hfx6naGSO-6x"
+      }
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "t5onGp4JJDzr",
+        "outputId": "a37932e9-519d-4749-d22f-2632ae301f79"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Hallo worldl\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"Hallo worldl\")"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#Menampilkan Variabel Integer"
+      ],
+      "metadata": {
+        "id": "cF7FZATXQVRN"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "usia = 20\n",
+        "print(usia)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "_jKv3wS-MOVM",
+        "outputId": "732b2147-0747-4d01-84c1-5b6a043f059b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "20\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "beratBadan = 50\n",
+        "print(beratBadan)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "teVOqsskNELk",
+        "outputId": "34b79869-a2f8-4ffc-ad7d-c96703a67ce3"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "50\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [],
+      "metadata": {
+        "id": "Zgb2HhiJOWAZ"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#menampilkan teks bebas dan nilai variabel"
+      ],
+      "metadata": {
+        "id": "Mhnd4B0mQoKj"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Tinggi badan: \" ,tinggibadan )"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "gS74KE5TOJmx",
+        "outputId": "dcc4d54a-b2e6-4799-f38c-098f4822077f"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Tinggi badan:  155\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Usia Anda: \" + str(usia))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "48kLz2_xRbMN",
+        "outputId": "d69c2b5d-2890-47fd-d263-bc0a460b3a24"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Usia Anda: 20\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "LuasMAN = 1.1\n",
+        "print(\"Luas MAN adalah \" + str(LuasMAN) + \".Kilometer persegi.\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5oZ591hrSbCO",
+        "outputId": "eb8b992b-2a57-44f0-f958-a23884341ae1"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Luas MAN adalah 1.1.Kilometer persegi.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"annisa latifatul husna\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "_364XplHKmL1",
+        "outputId": "46265fa3-5556-4be1-cbbd-5ef9d1e3a7ea"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "annisa latifatul husna\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "harga_telur = 26000\n",
+        "nama_pembeli = \"naysa\"\n",
+        "\n",
+        "print(\"Harga telur adalah \" , harga_telur , \"per kilogram\")\n",
+        "print(\"Nama pembeli telur adalah\", nama_pembeli)"
+      ],
+      "metadata": {
+        "id": "_aLgC0DTPR17",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "c8ed24d3-444e-4382-e0ba-f010674975ff"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Harga telur adalah  26000 per kilogram\n",
+            "Nama pembeli telur adalah naysa\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"harga telur adalah \" ,  \" , )"
+      ],
+      "metadata": {
+        "id": "WBbdl2tSWkmM"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Nama:habib jafar\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "vse9JwTeQfOB",
+        "outputId": "2c4b793b-6caa-4a92-895b-63eaf829d369"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Nama:habib jafar\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print('Nama:habib jafar')"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "4cS93CBFQ8Wu",
+        "outputId": "9b7533b6-840e-405e-f8aa-74efca2d5923"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Nama:habib jafar\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print('Nama:habib ja\\'far')"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "0tJASaBGRFqY",
+        "outputId": "b49a4f3c-4886-496d-a416-45f0f05243eb"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Nama:habib ja'far\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"habib ja'far\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "H_2wtMo1RZ3O",
+        "outputId": "34a2b236-1553-4418-ecee-2949b07dc375"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "habib ja'far\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Bu shinta berkata,\\\"Tenang fokus sejenak!\\\".\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "q3whSVvERj7O",
+        "outputId": "462362a9-6049-4379-c8e2-929c23fd0899"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Bu shinta berkata,\"Tenang fokus sejenak!\".\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print('Bu shinta berkata,\"Tenang fokus sejenak!\".')"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "te2xF0OkR9tR",
+        "outputId": "41e93b19-7c0e-436a-a9d8-b8329a6dcf6f"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Bu shinta berkata,\"Tenang fokus sejenak!\".\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"lokasi penyimpanan tugas KKA ada di local disk D:\\\\KKA\\\\Tugas\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "kyiHeEIXSOxS",
+        "outputId": "4f007e0b-3033-4fbe-db0b-903f8ec477b1"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "lokasi penyimpanan tugas KKA ada di local disk D:\\KKA\\Tugas\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "parameter fungsi print"
+      ],
+      "metadata": {
+        "id": "ZH9qP-QbV1YH"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "Tanggal =18\n",
+        "Bulan =\"februari\"\n",
+        "Tahun =2000\n",
+        "\n",
+        "#18-februari-2000\n",
+        "print(Tanggal)\n",
+        "print(Bulan)\n",
+        "print(Tahun)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "hSfpWyq_V-9M",
+        "outputId": "eb53be56-addc-4dbd-e3ec-f7bb656f8464"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "18\n",
+            "februari\n",
+            "2000\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#18-februari-2000\n",
+        "print(Tanggal, Bulan, Tahun, sep=\"-\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "6QxR5kuUWrzT",
+        "outputId": "0e2e24a1-fccb-453d-e349-2f53f27cd943"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "18-februari-2000\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#18-februari-2000\n",
+        "print(Tanggal, end=\"-\")\n",
+        "print(Bulan, end=\"-\")\n",
+        "print(Tahun)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "KcUStwEAXEX2",
+        "outputId": "8f98c81b-48de-4252-a138-eb805675fdbc"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "18-februari-2000\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "harga_telur = 26000\n",
+        "nama_pembeli =\"annisa\"\n",
+        "\n",
+        "print(\"Harga telur adalah\" , harga_telur ,\"per kilogram\")\n",
+        "print(\"Nama pembeli adalah\" ,nama_pembeli)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "UaESRivF_PaD",
+        "outputId": "6bd9f93f-da1f-41af-bbaf-bc3cc42595a9"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Harga telur adalah 26000 per kilogram\n",
+            "Nama pembeli adalah annisa\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Harga telur adalah \" + str(harga_telur)+\" per kilogram\")\n",
+        "print(\"Nama pembeli adalah \" + nama_pembeli )"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Lzkk76qKDRY8",
+        "outputId": "280b26c8-d554-4f6b-cb7f-beac41d44cd7"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Harga telur adalah 26000 per kilogram\n",
+            "Nama pembeli adalah annisa\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Harga telur adalah \" , harga_telur , \"per kilogram\")\n",
+        "print(\"Nama pembeli telur adalah\" , nama_pembeli)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "qWxjam0oENw1",
+        "outputId": "2cfcd115-90a4-40cb-ed56-d12bf1838337"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Harga telur adalah  26000 per kilogram\n",
+            "Nama pembeli telur adalah annisa\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Nama: annisa latifatul husna\")\n",
+        "print(\"Kelas: X-7\")\n",
+        "print(\"Nomer absen:03\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "aCWA3iAfFBWh",
+        "outputId": "d9ce3332-b5f2-4d6d-dc68-b2fa9c6fea10"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Nama: annisa latifatul husna\n",
+            "Kelas: X-7\n",
+            "Nomer absen:03\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Nama\\t\\t: annisa latifatul husna\\nkelas\\t\\t: x-7\\nNomer absen\\t: 03\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "rXJtaawjFjz1",
+        "outputId": "efe4b2f1-e413-4584-b1c5-b00e9209487c"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Nama\t\t: annisa latifatul husna\n",
+            "kelas\t\t: x-7\n",
+            "Nomer absen\t: 03\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"\"\"Nama:annisa latifatul husna\n",
+        "kelas: X.7\n",
+        "Nomer absen: 03\"\"\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "SgDgwNVwGPhP",
+        "outputId": "6d37442f-76ac-4c58-e54e-ae19b7a8f9ea"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Nama:annisa latifatul husna\n",
+            "kelas: X.7\n",
+            "Nomer absen: 03\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
